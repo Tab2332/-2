@@ -1,0 +1,21 @@
+# 依赖与构建产物
+frontend/node_modules/
+frontend/dist/
+backend/target/
+
+# 本地运行辅助（便携 Redis、npm 缓存、日志等）
+.tools/
+.claude/
+
+# 压缩包与临时文件
+release/
+*.zip
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.iml

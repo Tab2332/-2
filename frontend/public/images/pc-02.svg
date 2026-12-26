@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" role="img" aria-label="电脑展示图 2">
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#E6F5F3"/><stop offset="1" stop-color="#F7FCFB"/></linearGradient>
+    <linearGradient id="scr2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#16B8A6"/><stop offset="1" stop-color="#0B6B74"/></linearGradient>
+    <linearGradient id="base2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F4F6F8"/><stop offset="1" stop-color="#C2C9D1"/></linearGradient>
+    <radialGradient id="glow2" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#6AD9CC" stop-opacity=".95"/><stop offset="1" stop-color="#12A594" stop-opacity="0"/></radialGradient>
+    <pattern id="grid2" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#0E1420" stroke-opacity=".045" stroke-width="1"/></pattern>
+    <filter id="soft2" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="16"/></filter>
+    <clipPath id="clip2"><rect x="196" y="84" width="248" height="164" rx="9"/></clipPath>
+  </defs>
+  <rect width="640" height="480" fill="url(#bg2)"/>
+  <rect width="640" height="480" fill="url(#grid2)"/>
+  <circle cx="548" cy="86" r="104" fill="#12A594" opacity=".10"/>
+  <circle cx="86" cy="408" r="84" fill="#6AD9CC" opacity=".14"/>
+  <circle cx="566" cy="418" r="26" fill="none" stroke="#12A594" stroke-width="2" opacity=".25" stroke-dasharray="4 7"/>
+  <g transform="translate(26,26)">
+    <rect width="116" height="28" rx="14" fill="#12161C" opacity=".9"/>
+    <circle cx="16" cy="14" r="4" fill="#6AD9CC"/>
+    <text x="27" y="18.5" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="700" fill="#FFFFFF" letter-spacing="1.3">GEEK RENT</text>
+  </g>
+  <text x="612" y="45" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#1D2528" opacity=".45" letter-spacing="1.5">NO.02</text>
+  
+  <ellipse cx="320" cy="372" rx="212" ry="20" fill="#0E1420" opacity=".14"/>
+  <rect x="186" y="74" width="268" height="190" rx="16" fill="#1D2528"/>
+  <rect x="196" y="84" width="248" height="164" rx="9" fill="url(#scr2)"/>
+  <rect x="196" y="84" width="248" height="164" rx="9" fill="url(#scr2)"/>
+  <g clip-path="url(#clip2)">
+      <circle cx="412" cy="112" r="70" fill="url(#glow2)" opacity=".85"/>
+      <circle cx="230" cy="214" r="58" fill="#fff" opacity=".16"/>
+      <rect x="226" y="112" width="122" height="72" rx="9" fill="#fff" opacity=".92"/>
+      <rect x="238" y="124" width="46" height="7" rx="3.5" fill="#12A594"/>
+      <rect x="238" y="139" width="86" height="5" rx="2.5" fill="#C9D2E3"/>
+      <rect x="238" y="151" width="66" height="5" rx="2.5" fill="#DCE3F0"/>
+      <rect x="238" y="164" width="34" height="10" rx="5" fill="#6AD9CC"/>
+      <rect x="360" y="168" width="68" height="40" rx="8" fill="#fff" opacity=".2"/></g>
+  <circle cx="320" cy="80" r="2.6" fill="#4A5466"/>
+  <path d="M 320 262 L 320 282" stroke="#0E1420" stroke-opacity=".0" />
+  <path d="M 164 280 L 476 280 L 516 326 Q 522 338 508 338 L 132 338 Q 118 338 124 326 Z" fill="url(#base2)"/>
+  <path d="M 164 280 L 476 280 L 482 288 L 158 288 Z" fill="#000" opacity=".22"/>
+  <rect x="284" y="282" width="72" height="7" rx="3.5" fill="#000" opacity=".16"/>
+  <rect x="264" y="312" width="112" height="12" rx="6" fill="#000" opacity=".10"/>
+  <path d="M 152 322 L 488 322" stroke="#fff" stroke-opacity=".28" stroke-width="1.5"/>
+  
+</svg>

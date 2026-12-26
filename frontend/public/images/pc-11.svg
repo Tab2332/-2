@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" role="img" aria-label="电脑展示图 11">
+  <defs>
+    <linearGradient id="bg11" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#E7EBF8"/><stop offset="1" stop-color="#F8F9FD"/></linearGradient>
+    <linearGradient id="scr11" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1F49F2"/><stop offset="1" stop-color="#FFD23F"/></linearGradient>
+    <linearGradient id="base11" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#343C4A"/><stop offset="1" stop-color="#171B23"/></linearGradient>
+    <radialGradient id="glow11" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#F2543D" stop-opacity=".95"/><stop offset="1" stop-color="#1F49F2" stop-opacity="0"/></radialGradient>
+    <pattern id="grid11" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#0E1420" stroke-opacity=".045" stroke-width="1"/></pattern>
+    <filter id="soft11" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="16"/></filter>
+    
+  </defs>
+  <rect width="640" height="480" fill="url(#bg11)"/>
+  <rect width="640" height="480" fill="url(#grid11)"/>
+  <circle cx="548" cy="86" r="104" fill="#1F49F2" opacity=".10"/>
+  <circle cx="86" cy="408" r="84" fill="#F2543D" opacity=".14"/>
+  <circle cx="566" cy="418" r="26" fill="none" stroke="#1F49F2" stroke-width="2" opacity=".25" stroke-dasharray="4 7"/>
+  <g transform="translate(26,26)">
+    <rect width="116" height="28" rx="14" fill="#12161C" opacity=".9"/>
+    <circle cx="16" cy="14" r="4" fill="#F2543D"/>
+    <text x="27" y="18.5" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="700" fill="#FFFFFF" letter-spacing="1.3">GEEK RENT</text>
+  </g>
+  <text x="612" y="45" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#14171E" opacity=".45" letter-spacing="1.5">NO.11</text>
+  
+  <ellipse cx="320" cy="408" rx="170" ry="18" fill="#0E1420" opacity=".16"/>
+  <rect x="228" y="58" width="184" height="336" rx="18" fill="url(#base11)"/>
+  <rect x="244" y="78" width="96" height="290" rx="10" fill="#0B0F17" opacity=".92"/>
+  <rect x="244" y="78" width="96" height="290" rx="10" fill="url(#scr11)" opacity=".16"/>
+  <circle cx="292" cy="150" r="46" fill="#1F49F2" opacity=".16" filter="url(#soft11)"/>
+  
+    <circle cx="292" cy="142" r="34" fill="#0C1018" stroke="#1F49F2" stroke-width="3"/>
+    <circle cx="292" cy="142" r="27" fill="none" stroke="#F2543D" stroke-width="2" opacity=".8"/>
+    <path d="M 292 142 Q 309 142 313.2979531515138 156.9129873451272" stroke="#1F49F2" stroke-width="2.4" fill="none" opacity=".65" stroke-linecap="round"/><path d="M 292 142 Q 300.5 156.72243186433545 289.73395068856087 167.90106215038537" stroke="#1F49F2" stroke-width="2.4" fill="none" opacity=".65" stroke-linecap="round"/><path d="M 292 142 Q 283.5 156.72243186433545 268.4359975370471 152.98807480525818" stroke="#1F49F2" stroke-width="2.4" fill="none" opacity=".65" stroke-linecap="round"/><path d="M 292 142 Q 275 142 270.7020468484862 127.08701265487281" stroke="#1F49F2" stroke-width="2.4" fill="none" opacity=".65" stroke-linecap="round"/><path d="M 292 142 Q 283.5 127.27756813566455 294.26604931143913 116.09893784961461" stroke="#1F49F2" stroke-width="2.4" fill="none" opacity=".65" stroke-linecap="round"/><path d="M 292 142 Q 300.5 127.27756813566454 315.5640024629529 131.0119251947418" stroke="#1F49F2" stroke-width="2.4" fill="none" opacity=".65" stroke-linecap="round"/>
+    <circle cx="292" cy="142" r="5" fill="#F2543D"/>
+  
+    <circle cx="292" cy="224" r="34" fill="#0C1018" stroke="#F2543D" stroke-width="3"/>
+    <circle cx="292" cy="224" r="27" fill="none" stroke="#1F49F2" stroke-width="2" opacity=".8"/>
+    <path d="M 292 224 Q 309 224 313.2979531515138 238.9129873451272" stroke="#F2543D" stroke-width="2.4" fill="none" opacity=".65" stroke-linecap="round"/><path d="M 292 224 Q 300.5 238.72243186433545 289.73395068856087 249.90106215038537" stroke="#F2543D" stroke-width="2.4" fill="none" opacity=".65" stroke-linecap="round"/><path d="M 292 224 Q 283.5 238.72243186433545 268.4359975370471 234.98807480525818" stroke="#F2543D" stroke-width="2.4" fill="none" opacity=".65" stroke-linecap="round"/><path d="M 292 224 Q 275 224 270.7020468484862 209.0870126548728" stroke="#F2543D" stroke-width="2.4" fill="none" opacity=".65" stroke-linecap="round"/><path d="M 292 224 Q 283.5 209.27756813566455 294.26604931143913 198.09893784961463" stroke="#F2543D" stroke-width="2.4" fill="none" opacity=".65" stroke-linecap="round"/><path d="M 292 224 Q 300.5 209.27756813566455 315.5640024629529 213.0119251947418" stroke="#F2543D" stroke-width="2.4" fill="none" opacity=".65" stroke-linecap="round"/>
+    <circle cx="292" cy="224" r="5" fill="#1F49F2"/>
+  
+    <circle cx="292" cy="306" r="34" fill="#0C1018" stroke="#7DE2D1" stroke-width="3"/>
+    <circle cx="292" cy="306" r="27" fill="none" stroke="#1F49F2" stroke-width="2" opacity=".8"/>
+    <path d="M 292 306 Q 309 306 313.2979531515138 320.9129873451272" stroke="#7DE2D1" stroke-width="2.4" fill="none" opacity=".65" stroke-linecap="round"/><path d="M 292 306 Q 300.5 320.7224318643355 289.73395068856087 331.90106215038537" stroke="#7DE2D1" stroke-width="2.4" fill="none" opacity=".65" stroke-linecap="round"/><path d="M 292 306 Q 283.5 320.7224318643355 268.4359975370471 316.9880748052582" stroke="#7DE2D1" stroke-width="2.4" fill="none" opacity=".65" stroke-linecap="round"/><path d="M 292 306 Q 275 306 270.7020468484862 291.0870126548728" stroke="#7DE2D1" stroke-width="2.4" fill="none" opacity=".65" stroke-linecap="round"/><path d="M 292 306 Q 283.5 291.2775681356645 294.26604931143913 280.09893784961463" stroke="#7DE2D1" stroke-width="2.4" fill="none" opacity=".65" stroke-linecap="round"/><path d="M 292 306 Q 300.5 291.2775681356645 315.5640024629529 295.0119251947418" stroke="#7DE2D1" stroke-width="2.4" fill="none" opacity=".65" stroke-linecap="round"/>
+    <circle cx="292" cy="306" r="5" fill="#1F49F2"/>
+  <rect x="356" y="82" width="40" height="8" rx="4" fill="#fff" opacity=".18"/>
+  <rect x="356" y="100" width="40" height="8" rx="4" fill="#fff" opacity=".12"/>
+  <rect x="356" y="118" width="40" height="8" rx="4" fill="#fff" opacity=".12"/>
+  <circle cx="376" cy="366" r="11" fill="none" stroke="#F2543D" stroke-width="3"/>
+  <circle cx="376" cy="366" r="3.5" fill="#F2543D"/>
+  <rect x="242" y="394" width="34" height="12" rx="4" fill="#0E1420" opacity=".6"/>
+  <rect x="364" y="394" width="34" height="12" rx="4" fill="#0E1420" opacity=".6"/>
+  <rect x="432" y="110" width="118" height="26" rx="13" fill="#F2543D"/>
+  <text x="448" y="127" font-family="Arial, sans-serif" font-size="11" font-weight="700" fill="#fff" letter-spacing=".6">RTX 4070 SUPER</text>
+</svg>

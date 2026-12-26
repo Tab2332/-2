@@ -1,0 +1,66 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: computer-rental
+  datasource:
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    url: jdbc:mysql://localhost:3306/computer_rental?createDatabaseIfNotExist=true&useUnicode=true&characterEncoding=utf8&useSSL=false&serverTimezone=Asia/Shanghai&allowPublicKeyRetrieval=true
+    username: root
+    # 演示环境默认账号密码；生产环境可用环境变量 SPRING_DATASOURCE_PASSWORD 覆盖
+    password: "123456"
+    hikari:
+      maximum-pool-size: 20
+      minimum-idle: 5
+      connection-timeout: 30000
+  sql:
+    init:
+      mode: always
+      schema-locations: classpath:schema.sql
+      encoding: UTF-8
+      continue-on-error: false
+  redis:
+    host: localhost
+    port: 6379
+    database: 0
+    timeout: 3000ms
+    lettuce:
+      pool:
+        max-active: 16
+        max-idle: 8
+        min-idle: 2
+        max-wait: 2000ms
+  jackson:
+    time-zone: Asia/Shanghai
+  mvc:
+    throw-exception-if-no-handler-found: true
+  web:
+    resources:
+      add-mappings: false
+
+mybatis-plus:
+  configuration:
+    map-underscore-to-camel-case: true
+    log-impl: org.apache.ibatis.logging.slf4j.Slf4jImpl
+  global-config:
+    banner: false
+    db-config:
+      id-type: auto
+
+rental:
+  jwt:
+    # 演示环境密钥；生产环境务必替换（可用环境变量 RENTAL_JWT_SECRET 覆盖）
+    secret: "GeekRent-ComputerRental-2026-Secret-Key-Please-Change-In-Production-0123456789"
+    expire-seconds: 86400
+  cors:
+    # 允许跨域的前端来源（默认仅本机开发地址；上线时改为实际域名，多个用逗号分隔）
+    allowed-origin-patterns: http://localhost:*,http://127.0.0.1:*
+  order:
+    pay-timeout-minutes: 30
+    max-days: 365
+
+logging:
+  level:
+    root: info
+    com.rental: info
